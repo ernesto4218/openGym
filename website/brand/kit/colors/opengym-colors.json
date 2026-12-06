@@ -1,15 +1,15 @@
 {
   "name": "openGym",
   "colors": {
-    "openGym green": {
-      "hex": "#A3E635",
-      "rgb": "163 230 53",
+    "openGym purple": {
+      "hex": "#C084FC",
+      "rgb": "192 132 252",
       "use": "Buttons, highlights, the word Gym."
     },
     "Ink": {
       "hex": "#0C0E12",
       "rgb": "12 14 18",
-      "use": "Backgrounds, text on green."
+      "use": "Backgrounds, text on purple."
     },
     "Light": {
       "hex": "#EEF1F6",
@@ -21,10 +21,10 @@
       "rgb": "18 21 27",
       "use": "Text on light."
     },
-    "Green on light": {
-      "hex": "#4D7C0F",
-      "rgb": "77 124 15",
-      "use": "Green text on white (5:1)."
+    "Purple on light": {
+      "hex": "#7E22CE",
+      "rgb": "126 34 206",
+      "use": "Purple text on white (5:1+)."
     },
     "Surface": {
       "hex": "#1B1F26",

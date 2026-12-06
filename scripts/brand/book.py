@@ -9,7 +9,7 @@ import base64, os, re, sys
 KIT = sys.argv[1] if len(sys.argv) > 1 else 'website/brand/kit'
 INTER = os.environ.get('INTER_DIR', '')
 VERSION, DATE = '1.0', '9 November 2026'
-GREEN, INK, LIGHT, DARK, ONL, SURF, MUTED = '#a3e635', '#0c0e12', '#eef1f6', '#12151b', '#4d7c0f', '#1b1f26', '#8b919c'
+GREEN, INK, LIGHT, DARK, ONL, SURF, MUTED = '#d17cf7', '#0c0e12', '#eef1f6', '#12151b', '#4d7c0f', '#1b1f26', '#8b919c'
 
 def fonts():
     out = []
@@ -111,7 +111,7 @@ add(f'''<div><div class="sec"><span class="n">00</span><h2>About this document</
 <tr><td class="muted">Applies to</td><td>Apps (iPhone, Android, Apple Watch, Wear OS, Garmin), website, store listings, social media, print</td></tr>
 <tr><td class="muted">Downloads</td><td>opengym.ch/brand</td></tr></table></div>
 <div><table><tr><th>Version</th><th>Date</th><th>Change</th></tr>
-<tr><td>1.0</td><td>9 Nov 2026</td><td>First complete edition: one green (#A3E635) for logo and interface, outlined wordmark files, design principles, voice.</td></tr></table>
+<tr><td>1.0</td><td>9 Nov 2026</td><td>First complete edition: one green (#d17cf7) for logo and interface, outlined wordmark files, design principles, voice.</td></tr></table>
 <div class="callout"><b>The one rule.</b> Use the official files from opengym.ch/brand. Never redraw, retype or recolour the logo.</div></div></div>
 <h3 style="margin-top:16pt">Contents</h3>
 <table class="toc">
@@ -138,8 +138,8 @@ add('''<div class="grid2"><div><h3>Mission</h3><p>Help people train with a plan 
 <tr><td><b>Privacy-minded people</b></td><td>No account, no tracking, export everything, self-hosting.</td></tr>
 <tr><td><b>Contributors</b></td><td>Readable code, translations, a project that ships every two weeks.</td></tr></table></div></div>''')
 add('''<h3>Values</h3><div class="grid3">
-<div class="panel" style="background:#0c0e12;color:#eef1f6;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:36mm"><b style="font-size:13pt;color:#a3e635">Honest</b><span class="small" style="color:#b7bcc6">We say what the app does and what it does not. No dark patterns, no fake urgency.</span></div>
-<div class="panel" style="background:#a3e635;color:#0c0e12;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:36mm"><b style="font-size:13pt">Strong</b><span class="small">Heavy shapes, one loud colour, big numbers. Built for a sweaty hand between two sets.</span></div>
+<div class="panel" style="background:#0c0e12;color:#eef1f6;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:36mm"><b style="font-size:13pt;color:#d17cf7">Honest</b><span class="small" style="color:#b7bcc6">We say what the app does and what it does not. No dark patterns, no fake urgency.</span></div>
+<div class="panel" style="background:#d17cf7;color:#0c0e12;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:36mm"><b style="font-size:13pt">Strong</b><span class="small">Heavy shapes, one loud colour, big numbers. Built for a sweaty hand between two sets.</span></div>
 <div class="panel" style="background:#eef1f6;color:#12151b;flex-direction:column;align-items:flex-start;justify-content:flex-end;height:36mm"><b style="font-size:13pt">Calm</b><span class="small">Dark surfaces, lots of space, nothing that moves without a reason.</span></div></div>
 <h3>Personality</h3><table><tr><th>openGym is</th><th>openGym is not</th></tr>
 <tr><td>A good training partner: direct, encouraging, a little witty</td><td>A drill sergeant, a hype machine, a medical authority</td></tr>
@@ -218,7 +218,7 @@ d = [(f'<div style="width:30mm;transform:scaleX(1.4)">{svg(L)}</div>', 'Stretch 
      (f'<p style="font:700 16pt Georgia,serif;margin:0">OpenGym</p>', 'Retype it or change the spelling'),
      (f'<div style="width:36mm;transform:rotate(-12deg)">{svg(L)}</div>', 'Rotate it'),
      (f'<div style="width:36mm;filter:drop-shadow(1.5mm 1.5mm 1mm rgba(0,0,0,.45))">{svg(L)}</div>', 'Add shadows, glows or outlines'),
-     (f'<div style="background:linear-gradient(135deg,#a3e635,#22c55e,#0ea5e9);padding:3mm;border-radius:2mm"><div style="width:32mm">{svg("logo/opengym-logo-for-dark-backgrounds.svg")}</div></div>', 'Busy or colourful backgrounds'),
+     (f'<div style="background:linear-gradient(135deg,#d17cf7,#22c55e,#0ea5e9);padding:3mm;border-radius:2mm"><div style="width:32mm">{svg("logo/opengym-logo-for-dark-backgrounds.svg")}</div></div>', 'Busy or colourful backgrounds'),
      (f'<div style="display:flex;align-items:center;gap:5mm"><div style="width:14mm">{mark(GREEN)}</div><p style="font:700 12pt Inter;margin:0">open<span style="color:{GREEN}">Gym</span></p></div>', 'Change spacing or proportions')]
 add('<div class="grid4">' + ''.join(f'<div class="keep"><div class="panel no" style="background:#f6f7f9;height:26mm">{x}</div><p class="cap">{t}</p></div>' for x, t in d) + '</div>')
 add('''<h3>Co-branding</h3><p>Next to another logo, openGym keeps its clear space and is never larger or smaller than the partner logo by more than a third. Separate the two with space, never with a line. Do not combine the mark with another symbol into a new sign.</p>''')
@@ -227,7 +227,7 @@ end()
 # ---- 03 colour
 chapter('03', 'Colour', 'One green, lots of dark.')
 section('03.1', 'Palette', 'openGym green carries the brand. Everything else is ink, light and grey, so the green always means something.')
-cols = [('openGym green', '#A3E635', '163 230 53', 'C35 M0 Y90 K0', INK, 'Buttons, highlights, the word Gym, active states, charts'),
+cols = [('openGym green', '#d17cf7', '163 230 53', 'C35 M0 Y90 K0', INK, 'Buttons, highlights, the word Gym, active states, charts'),
         ('Ink', '#0C0E12', '12 14 18', 'C60 M40 Y40 K100', LIGHT, 'Backgrounds, text on green'),
         ('Light', '#EEF1F6', '238 241 246', 'C4 M2 Y0 K2', DARK, 'Text on dark, light surfaces'),
         ('Dark text', '#12151B', '18 21 27', 'C70 M55 Y40 K90', LIGHT, 'Text and "open" on light'),

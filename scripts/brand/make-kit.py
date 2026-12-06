@@ -14,7 +14,7 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'website/brand/kit'
 
-GREEN, INK, LIGHT, DARK, WHITE, ON_LIGHT = '#a3e635', '#0c0e12', '#eef1f6', '#12151b', '#ffffff', '#4d7c0f'
+GREEN, INK, LIGHT, DARK, WHITE, ON_LIGHT = '#d17cf7', '#0c0e12', '#eef1f6', '#12151b', '#ffffff', '#4d7c0f'
 RECTS = '''<rect x="80" y="242" width="352" height="28"/>
     <rect x="80" y="199" width="36" height="114"/>
     <rect x="131" y="169" width="47" height="174"/>

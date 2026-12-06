@@ -22,13 +22,13 @@ public class AccentThemeTest {
     @Test
     public void theBrandGreenComesFirst() {
         assertEquals("brand", AccentTheme.NAMES[0]);
-        assertEquals(0xa3e635, AccentTheme.COLORS[0]);
+        assertEquals(0xcf66ff, AccentTheme.COLORS[0]);
         assertEquals("lime", AccentTheme.NAMES[1]);
     }
 
     @Test
     public void widgetDarkensALightAccentOnWhiteOnly() {
-        int brand = 0xFFA3E635, white = 0xFFFFFFFF, card = 0xFF1C1C1E;
+        int brand = 0xFFcf66ff, white = 0xFFFFFFFF, card = 0xFF1C1C1E;
         int onWhite = OpenGymWidgetProvider.readableOn(brand, white);
         assertTrue(OpenGymWidgetProvider.contrast(onWhite, white) >= 3.0);
         assertEquals(brand, OpenGymWidgetProvider.readableOn(brand, card));

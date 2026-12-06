@@ -1,9 +1,9 @@
 :root {
-  --opengym-green: #A3E635;
-  --opengym-ink: #0C0E12;
-  --opengym-light: #EEF1F6;
-  --opengym-dark-text: #12151B;
-  --opengym-green-on-light: #4D7C0F;
-  --opengym-surface: #1B1F26;
-  --opengym-muted: #8B919C;
+  --opengym-green: #c677ff;
+  --opengym-ink: #0c0e12;
+  --opengym-light: #eef1f6;
+  --opengym-dark-text: #12151b;
+  --opengym-green-on-light: #933dd0;
+  --opengym-surface: #1b1f26;
+  --opengym-muted: #8b919c;
 }

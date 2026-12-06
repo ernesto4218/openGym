@@ -68,7 +68,7 @@ sec_logo = f'''<section class="bg-sec" id="logo" aria-labelledby="logo-h">
   <p>The mark is drawn on a 352 × 174 grid from five plain rectangles: one bar and four plates, centred on the bar, with square corners.</p>
   <figure class="ref-fig"><div class="bg-panel bg-panel-ink bg-construct">
     <svg viewBox="40 128 480 262" role="img" aria-label="Construction of the mark with its measurements">
-      <g fill="#a3e635">{RECTS}</g>
+      <g fill="#d17cf7">{RECTS}</g>
       <g stroke="#8b919c" stroke-width="1" fill="none"><path d="M80 150H432M80 146v8M432 146v8"/><path d="M455 169V343M451 169h8M451 343h8"/><path d="M478 199V313M474 199h8M474 313h8"/><path d="M80 362H116M80 358v8M116 358v8"/><path d="M131 362H178M131 358v8M178 358v8"/></g>
       <g fill="#b7bcc6" font-size="11" font-family="system-ui,sans-serif"><text x="256" y="144" text-anchor="middle">352</text><text x="461" y="236">174</text><text x="484" y="292">114</text>
       <text x="98" y="380" text-anchor="middle">36</text><text x="154" y="380" text-anchor="middle">47</text><text x="256" y="261" text-anchor="middle" fill="#0c0e12" font-weight="700">28</text></g>
@@ -109,23 +109,23 @@ sec_logo = f'''<section class="bg-sec" id="logo" aria-labelledby="logo-h">
   <div class="bg-grid3">''' + ''.join(f'<figure class="bg-card"><div class="bg-panel" style="background:{bg}">{logo(f)}</div><figcaption><b>{t}</b><span>{d}</span>{dl(f)}</figcaption></figure>' for f, bg, t, d in [
     ('opengym-logo-dark', '#0c0e12', 'Dark', 'Ink background included'), ('opengym-logo-light', '#ffffff', 'Light', 'White background included'),
     ('opengym-logo-for-dark-backgrounds', '#262c36', 'For dark backgrounds', 'Transparent'), ('opengym-logo-for-light-backgrounds', '#eef1f6', 'For light backgrounds', 'Transparent'),
-    ('opengym-logo-white', '#4d7c0f', 'All white', 'One colour'), ('opengym-logo-black', '#a3e635', 'All black', 'One colour, and on green')]) + '</div><div class="bg-grid3">' + ''.join(
+    ('opengym-logo-white', '#4d7c0f', 'All white', 'One colour'), ('opengym-logo-black', '#d17cf7', 'All black', 'One colour, and on green')]) + '</div><div class="bg-grid3">' + ''.join(
     f'<figure class="bg-card"><div class="bg-panel bg-panel-mark" style="background:{bg}"><img src="{K}/logo/{f}.svg" alt="{t}" width="352" height="174" loading="lazy"></div><figcaption><b>{t}</b>{dl(f)}</figcaption></figure>' for f, bg, t in [
     ('opengym-mark-green', '#0c0e12', 'Mark, green'), ('opengym-mark-white', '#262c36', 'Mark, white'), ('opengym-mark-black', '#eef1f6', 'Mark, black')]) + '</div>'
 
 L = f'{K}/logo/opengym-logo-for-light-backgrounds.svg'
 misuse = [(f'<img src="{L}" alt="" style="width:62%;transform:scaleX(1.35)">', 'Don’t stretch or squash it.'),
           (f'<img src="{L}" alt="" style="width:78%;filter:hue-rotate(38deg) saturate(1.4)">', 'Don’t use another green.'),
-          (f'<svg viewBox="80 169 352 174" style="width:46%"><g fill="#a3e635"><rect x="80" y="242" width="352" height="28" rx="14"/><rect x="80" y="199" width="36" height="114" rx="16"/><rect x="131" y="169" width="47" height="174" rx="20"/><rect x="334" y="169" width="47" height="174" rx="20"/><rect x="396" y="199" width="36" height="114" rx="16"/></g></svg>', 'Don’t round the corners or redraw it.'),
+          (f'<svg viewBox="80 169 352 174" style="width:46%"><g fill="#d17cf7"><rect x="80" y="242" width="352" height="28" rx="14"/><rect x="80" y="199" width="36" height="114" rx="16"/><rect x="131" y="169" width="47" height="174" rx="20"/><rect x="334" y="169" width="47" height="174" rx="20"/><rect x="396" y="199" width="36" height="114" rx="16"/></g></svg>', 'Don’t round the corners or redraw it.'),
           ('<span style="font:700 26px Georgia,serif;color:#12151b">OpenGym</span>', 'Don’t retype it or change the spelling.'),
           (f'<img src="{L}" alt="" style="width:76%;transform:rotate(-12deg)">', 'Don’t rotate it.'),
           (f'<img src="{L}" alt="" style="width:76%;filter:drop-shadow(5px 5px 4px rgba(0,0,0,.45))">', 'Don’t add shadows, glows or outlines.'),
           (f'<span style="display:block;width:86%;padding:6%;background:#7c3aed"><img src="{K}/logo/opengym-logo-for-dark-backgrounds.svg" alt="" style="width:100%;display:block"></span>', 'Don’t put the two-colour logo on other colours.'),
-          (f'<span style="display:flex;align-items:center;gap:14%;width:80%"><svg viewBox="80 169 352 174" style="width:34%;flex:none"><g fill="#a3e635">{RECTS}</g></svg><b style="font:700 20px system-ui;color:#12151b">open<span style="color:#a3e635">Gym</span></b></span>', 'Don’t change the spacing or sizes.')]
+          (f'<span style="display:flex;align-items:center;gap:14%;width:80%"><svg viewBox="80 169 352 174" style="width:34%;flex:none"><g fill="#d17cf7">{RECTS}</g></svg><b style="font:700 20px system-ui;color:#12151b">open<span style="color:#d17cf7">Gym</span></b></span>', 'Don’t change the spacing or sizes.')]
 sec_logo += '<h3 id="logo-misuse">Misuse</h3><p>These changes break the logo, at every size and in every version.</p><div class="bg-grid4">' + ''.join(
     f'<figure class="bg-card bg-no"><div class="bg-panel" style="background:#f4f5f7">{x}</div><figcaption><span>{t}</span></figcaption></figure>' for x, t in misuse) + '</div></section>'
 
-cols = [('openGym green', '#A3E635', '163 230 53', 'C35 M0 Y90 K0', '#0c0e12', 'Buttons, highlights, the word Gym'),
+cols = [('openGym green', '#d17cf7', '163 230 53', 'C35 M0 Y90 K0', '#0c0e12', 'Buttons, highlights, the word Gym'),
         ('Ink', '#0C0E12', '12 14 18', 'C60 M40 Y40 K100', '#eef1f6', 'Backgrounds, text on green'),
         ('Light', '#EEF1F6', '238 241 246', 'C4 M2 Y0 K2', '#12151b', 'Text on dark, light surfaces'),
         ('Dark text', '#12151B', '18 21 27', 'C70 M55 Y40 K90', '#eef1f6', 'Text on light'),
@@ -139,7 +139,7 @@ sec_colour = f'''<section class="bg-sec" id="colour" aria-labelledby="colour-h">
   {bp('Put ink on green, never white.', 'Text on a green button is #0C0E12. White on openGym green is only 1.5 : 1.')}
   {bp('Use the darker green for text on light.', 'On white and light grey, green words and links are #4D7C0F. The bright green stays for shapes there.')}
   {bp('Let people choose their own accent in the app.', 'New installs start with openGym green. The logo, the app icon and every brand surface stay openGym green whatever the user picks.')}
-  <div class="bg-ratio" aria-hidden="true"><span style="flex:7;background:#0c0e12"></span><span style="flex:2;background:#c9ced8"></span><span style="flex:1;background:#a3e635"></span></div>
+  <div class="bg-ratio" aria-hidden="true"><span style="flex:7;background:#0c0e12"></span><span style="flex:2;background:#c9ced8"></span><span style="flex:1;background:#d17cf7"></span></div>
   <div class="bg-swatches">''' + ''.join(f'<button type="button" class="bg-sw" data-copy="{h}" style="background:{h};color:{ink}" aria-label="Copy {n}, {h}"><b>{n}</b><span>{h}</span><em class="bg-copied">Copied</em></button>' for n, h, r, c, ink, u in cols) + f'''</div>
   <h3 id="colour-specs">Specifications</h3>
   <div class="ref-table"><table><thead><tr><th>Name</th><th>HEX</th><th>RGB</th><th>CMYK</th><th>Use</th></tr></thead><tbody>''' + ''.join(
