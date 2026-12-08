@@ -61,7 +61,7 @@ export default function BrandLogo({
           <rect key={x + "-" + y} x={x} y={y} width={w} height={h} />
         ))}
       </svg>
-      <span className="brand-lockup-open">open</span>
+      <span className="brand-lockup-open">Necole</span>
       <span className="brand-lockup-gym">Gym</span>
     </Tag>
   );

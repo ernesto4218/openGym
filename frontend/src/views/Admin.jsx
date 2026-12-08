@@ -1429,12 +1429,6 @@ export default function Admin() {
         </div>
       )}
 
-      {/* The Coach setup. Renders nothing at all unless the instance offers the Coach, so an admin
-        page on a box that never enabled it is byte-for-byte the page it was before. */}
-      <div ref={coachRef} className="adm-coach-anchor">
-        <AdminCoach />
-      </div>
-
       <InvitesCard
         invites={invites}
         reload={loadInvites}
