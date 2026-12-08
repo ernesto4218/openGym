@@ -85,7 +85,6 @@ export const PAGES = {
     tint: "var(--orange)",
     mod: "watch",
   },
-  data: { title: "Data & backup", icon: "folder", tint: "var(--blue)" },
   about: { title: "About & updates", icon: "info", tint: "var(--grey)" },
   // The phone app's own list of what it sent where this session (lib/net-log.js, views/NetworkLog.jsx).
   network: {

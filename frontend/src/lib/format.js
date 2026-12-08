@@ -328,7 +328,7 @@ export const ACCENTS = {
   brand: "#d17cf7",
   lime: "#30d158",
   sky: "#0a84ff",
-  orange: "#ff9f0a",
+  orange: "#d37dff",
   violet: "#bf5af2",
   pink: "#ff375f",
   red: "#ff453a",

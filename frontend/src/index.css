@@ -52,7 +52,7 @@
   --blue: #0a84ff;
   --green: #30d158;
   --red: #ff453a;
-  --orange: #ff9f0a;
+  --orange: #d37dff;
   --yellow: #ffd60a;
   --teal: #40c8e0;
   --indigo: #5e5ce6;
@@ -10639,7 +10639,7 @@ button.cal-wk:active {
     radial-gradient(circle, var(--surface) 0 52%, transparent 54%),
     conic-gradient(
       #ff453a,
-      #ff9f0a,
+      #d37dff,
       #ffd60a,
       #30d158,
       #40c8e0,

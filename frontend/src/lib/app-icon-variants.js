@@ -49,7 +49,7 @@ export const APP_ICON_VARIANTS = [
   {
     id: "orange",
     name: "Orange",
-    bg: "#ff9f0a",
+    bg: "#d37dff",
     fg: "#0c0e12",
     ios: "AppIcon-Orange",
     android: "IconOrange",
